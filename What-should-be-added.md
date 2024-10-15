@@ -1,0 +1,3 @@
+- Vee-Validation to validate the inputs and selects to provide better user experience.
+- Unit tests for useFetchAPI composable with MSW to mock response data.
+- e2e tests with Playwright to check usability
