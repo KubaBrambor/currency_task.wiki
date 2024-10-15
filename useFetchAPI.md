@@ -1,0 +1,3 @@
+I decided to implement a composable as a fetcher to promote code reusability across different components and to separate the data-fetching logic from the components themselves. THis approach enhance code organization which makes the components more readable and focused on rendering the UI. Composable, on the other hand, manages the state related to fetching data, such as loading and error states.
+Additionally, using TypeScript with the composable allows for better type safety, reducing potential errors. 
+Overall, this pattern simplifies testing and facilitates easier refactoring in the future.
